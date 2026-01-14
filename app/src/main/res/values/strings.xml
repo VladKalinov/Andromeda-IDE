@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Andromeda IDE</string>
+    <string name="welcome_message">Welcome to Andromeda IDE</string>
+    <string name="create_project">Create Project</string>
+    <string name="open_project">Open Project</string>
+    <string name="build_project">Build Project</string>
+    <string name="save_file">Save File</string>
+    <string name="new_file">New File</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+</resources>
