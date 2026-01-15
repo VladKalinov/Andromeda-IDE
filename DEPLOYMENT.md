@@ -19,7 +19,7 @@ ls -la
 ### Шаг 3: Загрузка на GitHub
 ```bash
 # В терминале:
-git remote add origin https://github.com/YOUR_USERNAME/Andromeda_Ide.git
+git remote add origin https://github.com/VladKalinov/Andromeda-IDE.git
 git branch -M main
 git add .
 git commit -m "Initial commit"

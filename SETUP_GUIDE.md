@@ -23,7 +23,7 @@
 cd /путь/к/Andromeda_Ide
 
 # Добавьте remote (ЗАМЕНИТЕ YOUR_USERNAME!)
-git remote add origin https://github.com/YOUR_USERNAME/Andromeda_Ide.git
+git remote add origin https://github.com/VladKalinov/Andromeda-IDE.git
 
 # Переименуйте ветку
 git branch -M main
@@ -115,10 +115,10 @@ Andromeda_Ide/
 ### Для разработчиков
 ```bash
 # 1. Клонировать репозиторий
-git clone https://github.com/YOUR_USERNAME/Andromeda_Ide.git
+git clone https://github.com/VladKalinov/Andromeda-IDE.git
 
 # 2. Запустить настройку
-cd Andromeda_Ide
+cd Andromeda-IDE
 chmod +x setup.sh
 ./setup.sh
 
@@ -176,7 +176,7 @@ git push
 - **GitHub настройка**: `GITHUB_SETUP.md`
 - **Развертывание**: `DEPLOYMENT.md`
 - **Вклад**: `CONTRIBUTING.md`
-- **Issues**: [Создать Issue](https://github.com/YOUR_USERNAME/Andromeda_Ide/issues/new/choose)
+- **Issues**: [Создать Issue](https://github.com/VladKalinov/Andromeda-IDE/issues/new/choose)
 
 ---
 

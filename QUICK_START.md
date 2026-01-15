@@ -3,7 +3,7 @@
 ## Для пользователей
 
 ### 1. Установка
-- Скачайте `app-debug.apk` из [Releases](https://github.com/YOUR_USERNAME/Andromeda_Ide/releases)
+- Скачайте `app-debug.apk` из [Releases](https://github.com/VladKalinov/Andromeda-IDE/releases)
 - Установите на Android устройство (требуется Android 9.0+)
 - При первом запуске предоставьте разрешения на доступ к файлам
 
@@ -31,8 +31,8 @@
 
 ```bash
 # 1. Клонируйте репозиторий
-   git clone https://github.com/YOUR_USERNAME/Andromeda_Ide.git
-cd Andromeda_Ide
+   git clone https://github.com/VladKalinov/Andromeda-IDE.git
+   cd Andromeda-IDE
 
 # 2. Запустите скрипт настройки
 chmod +x setup.sh
@@ -93,13 +93,13 @@ Andromeda_Ide/
 
 - [Полная документация](README.md)
 - [CONTRIBUTING.md](CONTRIBUTING.md) - правила вклада
-- [GitHub Issues](https://github.com/YOUR_USERNAME/Andromeda_Ide/issues) - баги и фичи
-- [Discussions](https://github.com/YOUR_USERNAME/Andromeda_Ide/discussions) - обсуждения
+- [GitHub Issues](https://github.com/VladKalinov/Andromeda-IDE/issues) - баги и фичи
+- [Discussions](https://github.com/VladKalinov/Andromeda-IDE/discussions) - обсуждения
 
 ## 🆘 Нужна помощь?
 
-- Откройте [Issue](https://github.com/YOUR_USERNAME/Andromeda_Ide/issues/new/choose)
-- Проверьте [обсуждения](https://github.com/YOUR_USERNAME/Andromeda_Ide/discussions)
+- Откройте [Issue](https://github.com/VladKalinov/Andromeda-IDE/issues/new/choose)
+- Проверьте [обсуждения](https://github.com/VladKalinov/Andromeda-IDE/discussions)
 - Прочтите [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ---

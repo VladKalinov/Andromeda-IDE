@@ -1,18 +1,16 @@
 # Andromeda IDE - Android IDE на Kotlin
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME/Andromeda_Ide/actions/workflows/build.yml">
-    <img src="https://github.com/YOUR_USERNAME/Andromeda_Ide/actions/workflows/build.yml/badge.svg" alt="Build Status">
+  <a href="https://github.com/VladKalinov/Andromeda-IDE/actions/workflows/build.yml">
+    <img src="https://github.com/VladKalinov/Andromeda-IDE/actions/workflows/build.yml/badge.svg" alt="Build Status">
   </a>
-  <a href="https://github.com/YOUR_USERNAME/Andromeda_Ide/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/YOUR_USERNAME/Andromeda_Ide" alt="License">
+  <a href="https://github.com/VladKalinov/Andromeda-IDE/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/VladKalinov/Andromeda-IDE" alt="License">
   </a>
-  <a href="https://github.com/YOUR_USERNAME/Andromeda_Ide/releases">
-    <img src="https://img.shields.io/github/v/release/YOUR_USERNAME/Andromeda_Ide" alt="Release">
+  <a href="https://github.com/VladKalinov/Andromeda-IDE/releases">
+    <img src="https://img.shields.io/github/v/release/VladKalinov/Andromeda-IDE" alt="Release">
   </a>
 </p>
-
-> **⚠️ Важно:** Замените `YOUR_USERNAME` на ваше имя пользователя GitHub!
 
 
 Базовая Android IDE с поддержкой Android 9-16.1, написанная на Kotlin.
@@ -170,7 +168,7 @@ implementation("com.google.code.gson:gson:2.10.1")
 
 ### Для пользователей
 
-1. Скачайте последний APK из [Releases](https://github.com/yourusername/Andromeda_Ide/releases)
+1. Скачайте последний APK из [Releases](https://github.com/VladKalinov/Andromeda-IDE/releases)
 2. Установите на Android устройство (9.0+)
 3. Предоставьте разрешения на доступ к файлам
 4. Начните создавать проекты!
@@ -179,8 +177,8 @@ implementation("com.google.code.gson:gson:2.10.1")
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/yourusername/Andromeda_Ide.git
-   cd Andromeda_Ide
+   git clone https://github.com/VladKalinov/Andromeda-IDE.git
+   cd Andromeda-IDE
    ```
 
 2. Запустите скрипт настройки:

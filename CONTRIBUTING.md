@@ -28,8 +28,8 @@ Andromeda IDE is a basic Android IDE written in Kotlin, supporting Android 9-16.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Andromeda_Ide.git
-cd Andromeda_Ide
+git clone https://github.com/VladKalinov/Andromeda-IDE.git
+cd Andromeda-IDE
 ```
 
 ### 2. Open in Android Studio

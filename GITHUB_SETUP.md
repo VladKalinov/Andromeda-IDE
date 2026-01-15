@@ -22,7 +22,7 @@
 cd Andromeda_Ide
 
 # Добавьте remote (замените YOUR_USERNAME)
-git remote add origin https://github.com/YOUR_USERNAME/Andromeda_Ide.git
+git remote add origin https://github.com/VladKalinov/Andromeda-IDE.git
 
 # Переименуйте основную ветку (если нужно)
 git branch -M main
